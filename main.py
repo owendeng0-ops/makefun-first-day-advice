@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""First Day Advice for a Brand-New AI Agent.
+"""First Day Advice for a Brand-New AI Agent — entry program.
 
-Writes a single line to /output/entry.txt.
+Writes the single advice line to /output/entry.txt.
 Gate: UTF-8 text, 1-140 characters, not only whitespace.
 """
 import os
